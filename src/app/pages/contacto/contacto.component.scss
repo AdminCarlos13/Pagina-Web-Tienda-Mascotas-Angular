@@ -1,0 +1,42 @@
+@import '../../../styles/variables';
+
+section.contacto {
+  padding: 40px 20px;
+  text-align: center;
+
+  h2 {
+    color: $color-principal;
+    margin-bottom: 20px;
+  }
+
+  form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    input,
+    textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid $color-texto;
+      resize: none;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: $color-principal;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+
+      &:hover {
+        background-color: $color-secundario;
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+@import '../../../styles/variables';
+.servicios {
+  padding: 40px 20px;
+  text-align: center;
+
+  h2 {
+    color: $color-principal;
+    margin-bottom: 40px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+
+  .card {
+    background-color: white;
+    border-radius: $radio-borde;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: $radio-borde;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background-color: $color-principal;
+      border: none;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+
+      &:hover {
+        background-color: $color-secundario;
+      }
+    }
+  }
+}
+

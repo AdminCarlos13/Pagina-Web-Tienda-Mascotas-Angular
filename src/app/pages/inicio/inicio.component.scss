@@ -1,0 +1,32 @@
+.portada {
+  background-image: url("assets/img/fondopri.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 100px 20px;
+  color: black;
+}
+
+.portada h2 {
+  color: black;
+}
+
+.portada p {
+  color: black;
+}
+
+button {
+  background-color: $color-principal;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+
+  &:hover {
+    background-color: $color-secundario;
+  }
+}
